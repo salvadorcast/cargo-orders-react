@@ -1,0 +1,97 @@
+.header-space {
+    width: 34px;
+    height: 34px;
+}
+
+.about-card {
+    background: #0d1215;
+    border: 1px solid #222a2f;
+    border-radius: 22px;
+    padding: 28px 20px;
+    margin-top: 26px;
+    text-align: center;
+}
+
+.about-avatar {
+    width: 92px;
+    height: 92px;
+    border-radius: 50%;
+    background: #fff200;
+    color: #000000;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 18px;
+    border: 6px solid #242c31;
+}
+
+.about-card h2 {
+    margin: 0;
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 900;
+}
+
+.about-card p {
+    margin: 8px 0 0;
+    color: #8a9299;
+    font-size: 14px;
+    line-height: 22px;
+}
+
+.about-divider {
+    height: 1px;
+    background: #222a2f;
+    margin: 24px 0;
+}
+
+.about-link {
+    min-height: 54px;
+    border: 1px solid #222a2f;
+    background: #10171a;
+    border-radius: 16px;
+    padding: 0 16px;
+    margin-bottom: 12px;
+    color: #ffffff;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.about-link span {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.about-link svg {
+    color: #fff200;
+}
+
+.about-link.static {
+    cursor: default;
+}
+
+.about-note {
+    background: #0d1215;
+    border: 1px solid #222a2f;
+    border-radius: 18px;
+    padding: 20px;
+    margin-top: 24px;
+}
+
+.about-note h3 {
+    color: #ffffff;
+    margin: 0 0 10px;
+    font-size: 16px;
+    font-weight: 900;
+}
+
+.about-note p {
+    color: #8a9299;
+    margin: 0;
+    font-size: 13px;
+    line-height: 22px;
+}

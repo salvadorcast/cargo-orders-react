@@ -1,0 +1,15 @@
+export const colors = {
+    background: '#070B0D',
+    card: '#0D1215',
+    cardBorder: '#222A2F',
+    yellow: '#fff200ea',
+    white: '#FFFFFF',
+    text: '#F4F4F4',
+    muted: '#8A9299',
+    mutedDark: '#4D555B',
+    blue: '#1E9BFF',
+    green: '#2ECC71',
+    danger: '#FF5C5C',
+    line: '#3A4248',
+    black: '#000000',
+};
